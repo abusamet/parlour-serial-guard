@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "parlour-serial-guard"
+version = "0.1.0"
+description = "Offline salon/parlour serial audit: double-booking, advance policy, reminders and waitlist fit for Bangladesh."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Abu Samet Ibna Haque" }]
+keywords = ["bangladesh", "salon", "parlour", "appointment", "no-show", "small-business", "automation"]
+
+[project.scripts]
+parlour-serial-guard = "parlour_serial_guard.cli:main"
+
+[tool.setuptools]
+packages = ["parlour_serial_guard"]
