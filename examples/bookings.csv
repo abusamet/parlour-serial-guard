@@ -1,0 +1,10 @@
+booking_id,customer_name,phone,service,staff,date,start_time,duration_min,buffer_min,price_taka,advance_paid_taka,status,channel,reminder_day_before,reminder_2h,past_no_shows,past_visits
+B-101,Ruma Akter,01710000001,Bridal package,Sharmin,2027-01-02,10:00,240,15,15000,0,booked,online,no,no,0,2
+B-102,Tania Rahman,01810000002,Hair treatment,Sharmin,2027-01-02,13:00,120,10,3500,700,confirmed,phone,yes,no,0,5
+B-103,Nusrat Jahan,01910000003,Facial,Sharmin,2027-01-02,14:30,60,10,1800,0,booked,walkin,no,no,0,1
+B-104,Farhana Islam,01610000004,Threading,Mitu,2027-01-02,11:00,15,5,150,0,confirmed,walkin,yes,yes,0,20
+B-105,Sharmin Akter,01510000005,Party makeup,Mitu,2027-01-02,16:00,90,10,4000,200,booked,online,no,no,3,1
+B-106,Ruma Akter,+8801710000001,Mehndi,Mitu,2027-01-02,10:30,60,10,1200,0,booked,phone,no,no,0,2
+B-107,Sadia Afrin,01310000007,Haircut,Sharmin,2027-01-02,18:00,45,10,800,0,waitlist,phone,no,no,0,3
+B-108,Old Client A,01410000008,Facial,Mitu,2026-12-20,12:00,60,10,1800,0,completed,phone,yes,yes,0,4
+B-109,Old Client B,01410000009,Facial,Mitu,2026-12-21,12:00,60,10,1800,0,no_show,phone,no,no,1,1
