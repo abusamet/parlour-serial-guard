@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1e3a"/><stop offset="1" stop-color="#123a5f"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="360" fill="url(#bg)"/>
+  <rect x="0" y="330" width="1200" height="6" fill="#c9a227"/>
+  <circle cx="1040" cy="90" r="130" fill="none" stroke="#2dd4bf" stroke-opacity="0.35" stroke-width="2"/>
+  <circle cx="1040" cy="90" r="80" fill="none" stroke="#c9a227" stroke-opacity="0.5" stroke-width="2"/>
+  <text x="70" y="140" font-family="Verdana, sans-serif" font-size="64" font-weight="bold" fill="#ffffff">Parlour Serial Guard</text>
+  <text x="72" y="200" font-family="Verdana, sans-serif" font-size="30" fill="#2dd4bf">No double-booked chairs. No empty bridal slots.</text>
+  <text x="72" y="252" font-family="Verdana, sans-serif" font-size="24" fill="#cbd5e1">Offline serial-book audit for Bangladesh salons &amp; parlours</text>
+  <text x="72" y="292" font-family="Verdana, sans-serif" font-size="20" fill="#94a3b8">double-booking · advance policy · reminders · waitlist fit</text>
+</svg>

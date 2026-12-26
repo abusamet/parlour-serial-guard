@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="300" viewBox="0 0 1100 300">
+  <defs>
+    <marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#c9a227"/>
+    </marker>
+  </defs>
+  <rect width="1100" height="300" fill="#0b1e3a"/>
+  <g font-family="Verdana, sans-serif" font-size="19" fill="#ffffff" text-anchor="middle">
+    <rect x="30" y="105" width="200" height="90" rx="12" fill="#123a5f" stroke="#2dd4bf"/>
+    <text x="130" y="143">Booking book</text><text x="130" y="170" font-size="15" fill="#cbd5e1">CSV export</text>
+    <rect x="300" y="105" width="220" height="90" rx="12" fill="#123a5f" stroke="#2dd4bf"/>
+    <text x="410" y="143">Policy engine</text><text x="410" y="170" font-size="15" fill="#cbd5e1">advance · hours · buffer</text>
+    <rect x="590" y="105" width="220" height="90" rx="12" fill="#123a5f" stroke="#c9a227"/>
+    <text x="700" y="143">Audit findings</text><text x="700" y="170" font-size="15" fill="#cbd5e1">verdicts + EN/BN drafts</text>
+    <rect x="880" y="105" width="190" height="90" rx="12" fill="#123a5f" stroke="#2dd4bf"/>
+    <text x="975" y="143">Front desk</text><text x="975" y="170" font-size="15" fill="#cbd5e1">human sends</text>
+  </g>
+  <g stroke="#c9a227" stroke-width="3">
+    <line x1="230" y1="150" x2="292" y2="150" marker-end="url(#arr)"/>
+    <line x1="520" y1="150" x2="582" y2="150" marker-end="url(#arr)"/>
+    <line x1="810" y1="150" x2="872" y2="150" marker-end="url(#arr)"/>
+  </g>
+  <text x="550" y="60" font-family="Verdana, sans-serif" font-size="24" fill="#ffffff" text-anchor="middle">Parlour Serial Guard — flow</text>
+  <text x="550" y="255" font-family="Verdana, sans-serif" font-size="16" fill="#94a3b8" text-anchor="middle">Fully offline · no wallet access · no message sending · phones masked</text>
+</svg>
